@@ -1,21 +1,21 @@
-BreathOfTheWild_AARemoval
-BreathOfTheWild_HighResShadows
-CaptainToad_AARemoval
-ColorSplash_AARemoval
-HighResGamepad
-MK8_AARemoval
-MK8_HighResShadows
-NintendoLand_HighResShadows
-NSMBU_AARemoval
-NSMBU_HighResShadows
-Smash_HighResShadows
-Splatoon_HighResShadows
-SuperMario3DWorld_AARemoval
-SuperMario3DWorld_HighResShadows
-TheWindWaker_AARemoval
-TheWindWaker_HighResShadows
-TropicalFreeze_AARemoval
-TwilightPrincess_AARemoval
-TwilightPrincess_HighResShadows
-XCX_AARemoval
-XCX_HighResShadows
+* BreathOfTheWild_AARemoval
+* BreathOfTheWild_HighResShadows
+* CaptainToad_AARemoval
+* ColorSplash_AARemoval
+* HighResGamepad
+* MK8_AARemoval
+* MK8_HighResShadows
+* NintendoLand_HighResShadows
+* NSMBU_AARemoval
+* NSMBU_HighResShadows
+* Smash_HighResShadows
+* Splatoon_HighResShadows
+* SuperMario3DWorld_AARemoval
+* SuperMario3DWorld_HighResShadows
+* TheWindWaker_AARemoval
+* TheWindWaker_HighResShadows
+* TropicalFreeze_AARemoval
+* TwilightPrincess_AARemoval
+* TwilightPrincess_HighResShadows
+* XCX_AARemoval
+* XCX_HighResShadows
