@@ -1,4 +1,0 @@
-* BreathOfTheWild_32Bit
-* BreathOfTheWild_TwilightRealm
-* BreathOfTheWild_VirtualBoy
-* ColorSplash_VirtualBoy
