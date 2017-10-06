@@ -1,4 +1,4 @@
-Graphic packs behave like graphic mods. Anyone can make one (assuming they have the necessary know-how) and users can download and install them. In the options of Cemu, individual graphic packs can then be enabled or disabled. Additionally, multiple graphic packs can be active for the same game as long as they don't interfere with each other. You can mix and match according to your own personal preference. 
+Graphic packs behave like graphic mods. Anyone can make one (assuming they have the necessary know-how) and users can download and install them. In the options of Cemu, individual graphic packs can then be enabled or disabled. Additionally, multiple graphic packs can be actived for the same game as long as they don't interfere with each other. You can mix and match according to your own personal preference. 
 
 ==What graphic packs are able to do:==
 *Change the game's internal resolution
