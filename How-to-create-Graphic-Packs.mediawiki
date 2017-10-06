@@ -56,6 +56,8 @@ vsyncFrequency = 144
 width = 1280
 height = 720
 formatsExcluded = 0x41A # exclude the intro background texture
+overwriteFormat = 0x001
+tileModesExcluded = 0x001
 overwriteWidth = 3840
 overwriteHeight = 2160
 </pre>
@@ -106,10 +108,10 @@ Note that texture rules are applied upon creation of the texture. Multiple rules
 !<small>description</small>
 |-
 |<pre>width</pre>
-|
+|The width of the texture that you want to modify
 |-
 |<pre>height</pre>
-|
+|The height of the texture that you want to modify
 |-
 |<pre>formats</pre>
 |Texture format must match any of these ('0x' prefix denotes hexadecimal format, can contain multiple formats separated by comma)
@@ -117,14 +119,17 @@ Note that texture rules are applied upon creation of the texture. Multiple rules
 |<pre>formatsExcluded</pre>
 |If any of the filter settings above are omitted they are not evaluated. This allows you to write a rule that, for example, only filters for the width of a texture but not the height.
 |-
+|<pre>overwriteFormat</pre>
+|Replaces all the formats under this resolution (unless included/excluded via formats/excludeFormats) with the one defined here.
+|-
+|<pre>tileModesExcluded</pre>
+|Skips CPU-generated textures, generally used by videos (ex. Xenoblade Chronicles X, Bayonetta 2)
+|-
 |<pre>overwriteWidth</pre>
 |Like filter settings you can omit individual overwrite settings. This allows to selectively overwrite the width but not the height etc.
 |-
 |<pre>overwriteHeight</pre>
 |Like filter settings you can omit individual overwrite settings. This allows to selectively overwrite the width but not the height etc.
-|-
-|<pre>overwriteFormat</pre>
-|new texture format
 |}
 
 === Common use case example: ===
