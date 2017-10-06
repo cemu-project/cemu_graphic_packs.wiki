@@ -17,7 +17,7 @@ From a technical standpoint, graphic packs allow the following:
 However, there are some limitations as well. Graphic packs intercept at the rendering level, so they can't alter the logic of the game.
 
 ==Create a graphic pack==
-A [[Tutorial:Graphic pack|graphic pack]] is a folder with the the name of the game, without spaces and at the end the resolution. For example:<code>NameOfGame_1080p</code>
+A graphic pack is a folder with the the name of the game, without spaces and at the end the resolution. For example:<code>NameOfGame_1080p</code>
 
 Resolutions are for example:
 {|
@@ -35,7 +35,7 @@ Resolutions are for example:
 *5760p
 |}
 
-In this folder are the txt file <code>rules.txt</code>. [[Tutorial:Graphic pack|Click here to learn how to install a graphic pack]]
+In this folder are the txt file <code>rules.txt</code>.
 
 ===rules.txt===
 rules.txt contains information about the graphic pack, the games it is applied to and one or multiple rules that can modify texture properties. Everything after a <code>#</code> character is considered a comment.
