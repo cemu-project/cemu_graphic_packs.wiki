@@ -79,7 +79,7 @@ There are the three section: [Definition], [Control], and [TextureRedefine]. Und
 |Version 2 is used since Cemu 1.8.0 and must always be set
 |}
 
-====Section: [Definition]====
+====Section: [Control]====
 {| class="wikitable"
 !colspan="2"|Variables in the section [Control]
 |-
