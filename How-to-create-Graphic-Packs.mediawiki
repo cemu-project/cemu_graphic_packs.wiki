@@ -6,7 +6,6 @@ Graphic packs behave like graphic mods. Anyone can make one (assuming they have 
 *Modify or remove post-processing effects
 *Workarounds for graphic bugs until there's a proper solution
 *Change lighting related aspects of the game
-*Add or change any visual aspect of the already existing materials
 *Custom Anti-Aliasing
 *Run 30fps games in 60fps (via Cemuhook)
 
