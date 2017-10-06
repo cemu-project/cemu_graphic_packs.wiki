@@ -8,11 +8,12 @@ Graphic packs behave like graphic mods. Anyone can make one (assuming they have 
 *Change lighting related aspects of the game
 *Add or change any visual aspect of the already existing materials
 *Custom Anti-Aliasing
-*Modify game code (via Cemuhook)
+*Run 30fps games in 60fps (via Cemuhook)
 
 From a technical standpoint, graphic packs allow the following:
 *Overwrite certain texture properties (like the resolution)
 *Overwrite shaders (very powerful since everything uses shaders)
+*Modify game code (via Cemuhook)
 
 However, there are some limitations as well. Graphic packs intercept at the rendering level, so they can't alter the logic of the game.
 
