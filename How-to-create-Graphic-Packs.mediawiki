@@ -14,8 +14,6 @@ From a technical standpoint, graphic packs allow the following:
 *Overwrite shaders (very powerful since everything uses shaders)
 *Modify game code (via Cemuhook)
 
-However, there are some limitations as well. Graphic packs intercept at the rendering level, so they can't alter the logic of the game.
-
 ==Create a graphic pack==
 A graphic pack is a folder with the the name of the game, without spaces and at the end the resolution. For example:<code>NameOfGame_1080p</code>
 
