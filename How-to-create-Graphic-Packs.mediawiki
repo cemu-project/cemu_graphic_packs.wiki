@@ -1,18 +1,18 @@
 Graphic packs behave like graphic mods. Anyone can make one (assuming they have the necessary know-how) and users can download and install them. In the options of Cemu, individual graphic packs can then be enabled or disabled. Additionally, multiple graphic packs can be active for the same game as long as they don't interfere with each other. You can mix and match according to your own personal preference. By default, Cemu will come with a bunch of graphic packs already pre-installed.
 
-==What graphic packs can potentially do:==
+==What graphic packs are able to do:==
 *Change the game's internal resolution
 *Increase the resolution and quality of shadows
 *Modify or remove post-processing effects
-*Workarounds for graphic bugs until we find a proper solution
+*Workarounds for graphic bugs until there's a proper solution
 *Change lighting related aspects of the game
 *Add or change any visual aspect of the already existing materials
 *Custom Anti-Aliasing
+*Modify game code (via Cemuhook)
 
 From a technical standpoint, graphic packs allow the following:
 *Overwrite certain texture properties (like the resolution)
 *Overwrite shaders (very powerful since everything uses shaders)
-*Custom textures and some more complex control over drawcalls (''Not yet supported but planned for the future'')
 
 However, there are some limitations as well. Graphic packs intercept at the rendering level, so they can't alter the logic of the game.
 
@@ -46,8 +46,11 @@ Here is a example of a rules.txt
 <pre>
 [Definition]
 titleIds = 000500001010ec00,0005000e1010ed00,0005000e1010eb00
-name = "Mario Kart 8 - 2160p (4K)"
+name = "Mario Kart 8 - 3840x2160 (4K)"
 version = 2
+
+[Control]
+vsyncFrequency = 144
 
 [TextureRedefine]
 width = 1280
@@ -57,7 +60,7 @@ overwriteWidth = 3840
 overwriteHeight = 2160
 </pre>
 
-There are the two Section [Definition] and [TextureRedefine] and under this section are some variables that can be changed
+There are the three section: [Definition], [Control], and [TextureRedefine]. Under these sections are some variables that can be changed.
 
 ====Section: [Definition]====
 {| class="wikitable"
@@ -70,10 +73,21 @@ There are the two Section [Definition] and [TextureRedefine] and under this sect
 |List of one or multiple titleIds (unique game indentifier) which are used to determine for which games this pack is active.
 |-
 |<pre>name</pre>
-|Name which appears in Cemu's "Graphic packs" window. We recommend a "gamename - effect" style naming scheme. E.g. "Mario Kart 8 - 1080p resolution".
+|Name which appears in Cemu's "Graphic packs" window. Setting it to a "gamename - effect" style naming scheme is recommended. E.g. "Mario Kart 8 - 1920x1080".
 |-
 |<pre>version</pre>
 |Version 2 is used since Cemu 1.8.0 and must always be set
+|}
+
+====Section: [Definition]====
+{| class="wikitable"
+!colspan="2"|Variables in the section [Control]
+|-
+!<small>variable</small>
+!<small>description</small>
+|-
+|<pre>vsyncFrequency</pre>
+|Sets the VSync frequency to any value that you want.
 |}
 
 ====Section: [TextureRedefine]====
