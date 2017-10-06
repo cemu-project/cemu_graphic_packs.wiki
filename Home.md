@@ -1,1 +1,1 @@
-Welcome to the cemu_graphic_packs wiki!
+Welcome to the graphic packs wiki!
