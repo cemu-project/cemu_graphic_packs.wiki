@@ -359,7 +359,7 @@ Therefore it is recommended to use third-party tools like Nvidia's NSIGHT or AMD
 Once you have located a shader that you want to edit, you can copy it from the dump/shaders/ directory into your graphics pack. You then can make any adjustments you want to the shader source. Any GLSL compilation errors will be written to log.txt
 ====Scaling pesky integer uf_remapped blocks====
 
-Rules.txt doesn’t always take care of values that are referenced in integer uf_remapped. To fix them takes a lot of poking around.. But if you just want to throw enough crap against the wall to see what sticks, you can convert all of them and use divide and conquer to sort out what breaks
+Rules.txt doesn’t always take care of values that are referenced in integer uf_remapped.  Fixing them takes a lot of poking around.. But if you just want to throw enough crap against the wall to see what sticks, you can convert all of them and use divide and conquer to sort out what breaks
 
 <b>RegEx Search for PS and VS</b>
 
