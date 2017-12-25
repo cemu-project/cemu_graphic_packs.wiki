@@ -363,7 +363,7 @@ Rules.txt doesn’t take care of values that are referenced in integer uf_remapp
 
 <b>RegEx Search for PS and VS</b>
 
-<code> ([\+\-] intBitsToFloat\(uf_remapped(?:PS|VS)\[([0-9])\]\.[xyzw]\)) </code>
+<code> ([\+\-] intBitsToFloat\(uf_remapped(?:PS|VS)\[([0-9]|[1-9][0-9])\]\.[xyzw]\)) </code>
 
 <b>Call-back</b>
 
