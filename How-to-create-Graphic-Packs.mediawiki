@@ -49,6 +49,7 @@ version = 2
 
 [Control]
 vsyncFrequency = 144
+overwriteLodBias = -16.0
 
 [TextureRedefine]
 width = 1280
