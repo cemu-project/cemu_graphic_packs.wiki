@@ -7,6 +7,7 @@ Graphic packs is like upscaling 3D in emulators but with more features. Anyone c
 *Workarounds for graphic bugs until there's a proper solution
 *Change lighting related aspects of the game
 *Custom Anti-Aliasing
+*Better LOD Bias
 *Run 30fps games in 60fps (via Cemuhook)
 
 From a technical standpoint, graphic packs allow the following:
@@ -43,7 +44,7 @@ Note: While not necessary, knowledge about engines, rendering concepts, graphic 
 Here is a example of a rules.txt
 <pre>
 [Definition]
-titleIds = 000500001010ec00,0005000e1010ed00,0005000e1010eb00
+titleIds = 000500001010EC00,000500001010ED00,000500001010EB00
 name = "Mario Kart 8 - 3840x2160 (4K)"
 version = 2
 
