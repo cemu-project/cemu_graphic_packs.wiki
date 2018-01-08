@@ -121,14 +121,23 @@ Note that texture rules are applied upon creation of the texture. Multiple rules
 |<pre>formats</pre>
 |Texture format must match any of these ('0x' prefix denotes hexadecimal format, can contain multiple formats separated by comma)
 |-
+|<pre>depth</pre>
+|Unknown usage
+|-
+|<pre>tilemodes</pre>
+|Unknown usage
+|-
 |<pre>formatsExcluded</pre>
 |If any of the filter settings above are omitted they are not evaluated. This allows you to write a rule that, for example, only filters for the width of a texture but not the height.
+|-
+|<pre>tileModesExcluded</pre>
+|Skips CPU-generated textures, generally used by videos (ex. Xenoblade Chronicles X, Bayonetta 2)
 |-
 |<pre>overwriteFormat</pre>
 |Replaces all the formats under this resolution (unless included/excluded via formats/excludeFormats) with the one defined here.
 |-
-|<pre>tileModesExcluded</pre>
-|Skips CPU-generated textures, generally used by videos (ex. Xenoblade Chronicles X, Bayonetta 2)
+|<pre>overwriteDepth</pre>
+|Unknown usage
 |-
 |<pre>overwriteWidth</pre>
 |Like filter settings you can omit individual overwrite settings. This allows to selectively overwrite the width but not the height etc.
