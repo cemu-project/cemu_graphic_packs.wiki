@@ -50,7 +50,6 @@ version = 2
 
 [Control]
 vsyncFrequency = 144
-overwriteLodBias = -16.0
 
 [TextureRedefine]
 width = 1280
@@ -90,12 +89,6 @@ There are the three section: [Definition], [Control], and [TextureRedefine]. Und
 |-
 |<pre>vsyncFrequency</pre>
 |Sets the VSync frequency to any value that you want.
-|-
-|<pre>overwriteLodBias</pre>
-|Overwrites the game's lod bias. Typical valid values are in range -16.0 to 16.0
-|-
-|<pre>overwriteRelativeLodBias</pre>
-|Add value to game's lod bias rather than overwriting it. Typical valid values are in range -16.0 to 16.0
 |}
 
 ====Section: [TextureRedefine]====
@@ -120,6 +113,12 @@ Note that texture rules are applied upon creation of the texture. Multiple rules
 |-
 |<pre>formats</pre>
 |Texture format must match any of these ('0x' prefix denotes hexadecimal format, can contain multiple formats separated by comma)
+|-
+|<pre>overwriteLodBias</pre>
+|Overwrites the game's lod bias. Typical valid values are in range -16.0 to 16.0
+|-
+|<pre>overwriteRelativeLodBias</pre>
+|Add value to game's lod bias rather than overwriting it. Typical valid values are in range -16.0 to 16.0
 |-
 |<pre>depth</pre>
 |Unknown usage
