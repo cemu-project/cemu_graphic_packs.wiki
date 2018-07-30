@@ -1,4 +1,4 @@
-Graphic packs is like upscaling 3D in emulators but with more features. Anyone can make one (assuming they have the necessary know-how) and users can download and install them. In the options of Cemu, individual graphic packs can then be enabled or disabled. Additionally, multiple graphic packs can be active for the same game as long as they don't interfere with each other, and different games can be activated at the same time. You can mix and match according to your own personal preference.
+Graphic packs are like upscaling 3D in emulators but with more features. Anyone can make one (assuming they have the necessary know-how) and users can download and install them. In the options of Cemu, individual graphic packs can then be enabled or disabled. Additionally, multiple graphic packs can be active for the same game as long as they don't interfere with each other, and different games can be activated at the same time. You can mix and match according to your own personal preference.
 
 ==What graphic packs are able to do==
 *Change the game's internal resolution
@@ -9,7 +9,7 @@ Graphic packs is like upscaling 3D in emulators but with more features. Anyone c
 *Custom Anti-Aliasing
 *Better LOD Bias
 *Run 30fps games in 60fps (via Cemuhook)
-*Modify aspect ratio's (via Cemuhook)
+*Modify aspect ratio (via Cemuhook)
 
 From a technical standpoint, graphic packs allow the following:
 *Overwrite certain texture properties (like the resolution)
@@ -17,37 +17,33 @@ From a technical standpoint, graphic packs allow the following:
 *Modify game code (via Cemuhook)
 
 ==Create a graphic pack==
-A graphic pack is a folder with the the name of the game, without spaces and at the end the resolution. For example:<code>NameOfGame_1080p</code>
+A graphic pack is a folder with the the name of the game without spaces. For example: <code>NameOfGame</code>
 
-Resolutions are for example:
-{|
-|style="vertical-align: top;"|
-*360p
-*540p
-|style="vertical-align: top;"|
-*720p
-*1080p
-|style="vertical-align: top;"|
-*2160p
-*2880p
-|style="vertical-align: top;"|
-*4320p
-*5760p
-|}
-
-In this folder are the txt file <code>rules.txt</code>.
+In this folder is the txt file <code>rules.txt</code>.
 
 ===Rules===
-rules.txt contains information about the graphic pack, the games it is applied to and one or multiple rules that can modify texture properties. Everything after a <code>#</code> character is considered a comment.
+rules.txt contains information about the graphic pack, the games it is applied to, the presets it contains and one or multiple rules that can modify texture properties. Everything after a <code>#</code> character is considered a comment.
 
 Note: While not necessary, knowledge about engines, rendering concepts, graphic effects etc. is helpful when trying to create your own graphic packs.
 
 Here is a example of a rules.txt
 <pre>
 [Definition]
-titleIds = 000500001010EC00,000500001010ED00,000500001010EB00
-name = "Mario Kart 8 - 3840x2160 (4K)"
-version = 2
+titleIds = 00050000101C9300,00050000101C9400,00050000101C9500
+name = Resolution Changer
+path = "The Legend of Zelda: Breath of the Wild/Resolution"
+description = Changes the game's resolution.
+version = 3
+
+[Preset]
+name = 1920x1080
+$width = 1920
+$height = 1080
+
+[Preset]
+name = 2560x1440
+$width = 2560
+$height = 1440
 
 [Control]
 vsyncFrequency = 144
@@ -55,14 +51,14 @@ vsyncFrequency = 144
 [TextureRedefine]
 width = 1280
 height = 720
-formatsExcluded = 0x41A # exclude the intro background texture
-overwriteFormat = 0x001
-tileModesExcluded = 0x001
-overwriteWidth = 3840
-overwriteHeight = 2160
+formatsExcluded = 0x431 # exclude intro background texture
+overwriteFormat = 0x1f
+tileModesExcluded = 0x1
+overwriteWidth = $width
+overwriteHeight = $height
 </pre>
 
-There are the three section: [Definition], [Control], and [TextureRedefine]. Under these sections are some variables that can be changed.
+There are the four sections: [Definition], [Preset], [Control], and [TextureRedefine]. Under these sections are some variables that can be changed.
 
 ====Section: [Definition]====
 {| class="wikitable"
@@ -75,10 +71,30 @@ There are the three section: [Definition], [Control], and [TextureRedefine]. Und
 |List of one or multiple titleIds (unique game indentifier) which are used to determine for which games this pack is active.
 |-
 |<pre>name</pre>
-|Name which appears in Cemu's "Graphic packs" window. Setting it to a "gamename - effect" style naming scheme is recommended. E.g. "Mario Kart 8 - 1920x1080".
+|Name which appears in Cemu's "Graphic packs" window. Setting it to what the pack does is recommended. (ex: Resolution Changer)
+|-
+|<pre>path</pre>
+|Path which appears in Cemu's "Graphic packs" window. Setting it with the game's name is recommended. (ex: "The Legend of Zelda: Breath of the Wild/Resolution")
+|-
+|<pre>description</pre>
+|The description of what the pack does.
 |-
 |<pre>version</pre>
-|Version 2 is used since Cemu 1.8.0 and must always be set
+|Version 3 is used since Cemu 1.13.0 and must always be set.
+|}
+
+====Section: [Preset]====
+{| class="wikitable"
+!colspan="2"|Variables in the section [Preset]
+|-
+!<small>variable</small>
+!<small>description</small>
+|-
+|<pre>name</pre>
+|The name of the preset.
+|-
+|<pre>$variable</pre>
+|A set variable for the preset. Can be width, height, scale multiply, bloom strength, etc. (ex: $width, $height, $multiply, $strength)
 |}
 
 ====Section: [Control]====
@@ -93,9 +109,9 @@ There are the three section: [Definition], [Control], and [TextureRedefine]. Und
 |}
 
 ====Section: [TextureRedefine]====
-After the [Definition] section one or multiple texture rules can follow. Currently there is only one type of rule supported, called 'TextureRedefine'. Below is a description of what it does and how it works.
+After the [Preset] or [Control] section one or more texture redefines can follow. Below is a description of what it does and how it works.
 
-This rule type can be used to overwrite certain texture properties, like the resolution or format. There are two parts to each 'TextureRedefine' rule:<br>
+This rule type can be used to overwrite certain texture properties, like the resolution or format. There are two parts to each rule:<br>
 *The filter settings - The rule will only apply to textures when the original texture properties match the values given by the filter settings.
 *The overwrite settings - If a texture matches the filter, these properties are applied. The idea is that via these rules you can tell Cemu which textures to modify and how to modify them.
 Note that texture rules are applied upon creation of the texture. Multiple rules can apply to the same textures as long as they don't interfere with each other (e.g. one rule to set the width/height and another rule to set the format)
@@ -147,14 +163,26 @@ Note that texture rules are applied upon creation of the texture. Multiple rules
 |}
 
 === Common use case example===
-Many games run in 1280x720 resolution and we would like to use a textureRule to upscale those games to 1920x1080. <br>
+Many games run in 1280x720 resolution and we would like to use a textureRule to upscale those games to 1920x1080 or 2560x1440. <br>
 Here is how it would look:
-<pre>[TextureRedefine]
+<pre>
+[Preset]
+name = 1920x1080
+$width = 1920
+$height = 1080
+
+[Preset]
+name = 2560x1440
+$width = 2560
+$height = 1440
+
+[TextureRedefine]
 width = 1280
 height = 720
-overwriteWidth = 1920
-overwriteHeight = 1080 </pre>
-This rule applies to all textures that have a resolution of 1280x720 and overwrites their resolution to be 1920x1080. Depending on the game, this might suffice for simple upscaling. However, since the filter settings in this example are very loose (only width and height is checked) the rule might catch unwanted textures. Some games use background or splash screen textures that have the same resolution as the intended screen resolution. Since Cemu resets the contents of a texture if any rule is applied, you would end up with a black background. A workaround for this is to use the texture dump feature of Cemu and figure out more exact filters.
+overwriteWidth = $width
+overwriteHeight = $height
+</pre>
+This rule applies to all textures that have a resolution of 1280x720 and overwrites their resolution to whatever preset is chosen. Depending on the game, this might suffice for simple upscaling. However, since the filter settings in this example are very loose (only width and height is checked) the rule might catch unwanted textures. Some games use background or splash screen textures that have the same resolution as the intended screen resolution. Since Cemu resets the contents of a texture if any rule is applied, you would end up with a black background. A workaround for this is to use the texture dump feature of Cemu and figure out more exact filters.
 
 ===List of all texture formats===
 {| class="wikitable"
