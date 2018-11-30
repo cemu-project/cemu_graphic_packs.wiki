@@ -1,0 +1,8 @@
+Welcome to the repository of game mods compatible with Cemu's graphic pack system!
+
+|Game|Name|Download|Comments
+|-|-|-|-
+|Splatoon|DualShock 4 Button Prompts|https://gamebanana.com/guis/33623|Replaces the Wii U button prompts with DualShock 4 button prompts|
+|Splatoon|Takoroka Flip Mesh|https://gamebanana.com/skins/163398|Replaces Takoroka Mesh with a King Flip Mesh variant|
+|Splatoon|Joker's Mask (Persona 5)|https://gamebanana.com/skins/159230|Replaces the Retro Specs with Joker's mask from Persona 5|
+|Splatoon|Fly Octo Fly over Battle|https://gamebanana.com/sounds/42564|Replaces all battle music with Fly Octo Fly from Splatoon 2: Octo Expansion|
