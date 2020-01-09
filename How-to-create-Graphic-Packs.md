@@ -322,13 +322,6 @@ $gameWidth = 1920
 $gameHeight = 1080
 
 [Preset]
-name = 3200x1800
-$width = 3200
-$height = 1800
-$gameWidth = 1920
-$gameHeight = 1080
-
-[Preset]
 name = 3840x2160
 $width = 3840
 $height = 2160
