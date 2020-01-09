@@ -211,13 +211,6 @@ $gameHeight = 720
 # Performance
 
 [Preset]
-name = 320x180
-$width = 320
-$height = 180
-$gameWidth = 1280
-$gameHeight = 720
-
-[Preset]
 name = 640x360
 $width = 640
 $height = 360
@@ -255,23 +248,9 @@ $gameWidth = 1280
 $gameHeight = 720
 
 [Preset]
-name = 3200x1800
-$width = 3200
-$height = 1800
-$gameWidth = 1280
-$gameHeight = 720
-
-[Preset]
 name = 3840x2160
 $width = 3840
 $height = 2160
-$gameWidth = 1280
-$gameHeight = 720
-
-[Preset]
-name = 5120x2880
-$width = 5120
-$height = 2880
 $gameWidth = 1280
 $gameHeight = 720
 
@@ -357,13 +336,6 @@ $gameHeight = 1080
 # Performance
 
 [Preset]
-name = 320x180
-$width = 320
-$height = 180
-$gameWidth = 1920
-$gameHeight = 1080
-
-[Preset]
 name = 640x360
 $width = 640
 $height = 360
@@ -384,14 +356,14 @@ $height = 720
 $gameWidth = 1920
 $gameHeight = 1080
 
-# Common HD Resolutions
-
 [Preset]
 name = 1600x900
 $width = 1600
 $height = 900
 $gameWidth = 1920
 $gameHeight = 1080
+
+# Common HD Resolutions
 
 [Preset]
 name = 2560x1440
@@ -411,13 +383,6 @@ $gameHeight = 1080
 name = 3840x2160
 $width = 3840
 $height = 2160
-$gameWidth = 1920
-$gameHeight = 1080
-
-[Preset]
-name = 5120x2880
-$width = 5120
-$height = 2880
 $gameWidth = 1920
 $gameHeight = 1080
 
