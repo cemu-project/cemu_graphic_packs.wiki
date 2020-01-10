@@ -248,13 +248,20 @@ $gameWidth = 1280
 $gameHeight = 720
 
 [Preset]
+name = 3200x1800
+$width = 3200
+$height = 1800
+$gameWidth = 1280
+$gameHeight = 720
+
+[Preset]
 name = 3840x2160
 $width = 3840
 $height = 2160
 $gameWidth = 1280
 $gameHeight = 720
 
-## THE FOLLOWING REQUIRE A GAME PATCH (patches.txt) FOR CUSTOM ASPECT RATIOS
+## THE FOLLOWING REQUIRE A GAME PATCH (patches.txt) FOR CUSTOM ASPECT RATIOS, DON'T ADD THESE IF THE GAME PATCH DOESN'T EXIST
 
 # Common Ultrawide Resolutions
 
@@ -322,13 +329,20 @@ $gameWidth = 1920
 $gameHeight = 1080
 
 [Preset]
+name = 3200x1800
+$width = 3200
+$height = 1800
+$gameWidth = 1920
+$gameHeight = 1080
+
+[Preset]
 name = 3840x2160
 $width = 3840
 $height = 2160
 $gameWidth = 1920
 $gameHeight = 1080
 
-## THE FOLLOWING REQUIRE A GAME PATCH (patches.txt) FOR CUSTOM ASPECT RATIOS
+## THE FOLLOWING REQUIRE A GAME PATCH (patches.txt) FOR CUSTOM ASPECT RATIOS, DON'T ADD THESE IF THE GAME PATCH DOESN'T EXIST
 
 # Common Ultrawide Resolutions
 
