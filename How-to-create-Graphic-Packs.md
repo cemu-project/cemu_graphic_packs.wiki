@@ -268,6 +268,13 @@ $height = 2880
 $gameWidth = 1280
 $gameHeight = 720
 
+[Preset]
+name = 7680x4320
+$width = 7680
+$height = 4320
+$gameWidth = 1280
+$gameHeight = 720
+
 ## THE FOLLOWING REQUIRE A GAME PATCH (patches.txt) FOR CUSTOM ASPECT RATIOS, DON'T ADD THESE IF THE GAME PATCH DOESN'T EXIST
 
 # Common Ultrawide Resolutions
@@ -290,6 +297,20 @@ $gameHeight = 720
 name = 5120x2160 (Ultrawide)
 $width = 5120
 $height = 2160
+$gameWidth = 1280
+$gameHeight = 720
+
+[Preset]
+name = 6880x2880 (Ultrawide)
+$width = 6880
+$height = 2880
+$gameWidth = 1280
+$gameHeight = 720
+
+[Preset]
+name = 10240x4320 (Ultrawide)
+$width = 10240
+$height = 4320
 $gameWidth = 1280
 $gameHeight = 720
 ```
@@ -363,6 +384,13 @@ $height = 2880
 $gameWidth = 1920
 $gameHeight = 1080
 
+[Preset]
+name = 7680x4320
+$width = 7680
+$height = 4320
+$gameWidth = 1920
+$gameHeight = 1080
+
 ## THE FOLLOWING REQUIRE A GAME PATCH (patches.txt) FOR CUSTOM ASPECT RATIOS, DON'T ADD THESE IF THE GAME PATCH DOESN'T EXIST
 
 # Common Ultrawide Resolutions
@@ -385,6 +413,20 @@ $gameHeight = 1080
 name = 5120x2160 (Ultrawide)
 $width = 5120
 $height = 2160
+$gameWidth = 1920
+$gameHeight = 1080
+
+[Preset]
+name = 6880x2880 (Ultrawide)
+$width = 6880
+$height = 2880
+$gameWidth = 1920
+$gameHeight = 1080
+
+[Preset]
+name = 10240x4320 (Ultrawide)
+$width = 10240
+$height = 4320
 $gameWidth = 1920
 $gameHeight = 1080
 ```
