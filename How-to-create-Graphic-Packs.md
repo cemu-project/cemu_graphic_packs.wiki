@@ -40,7 +40,7 @@ titleIds = 00050000101C9300,00050000101C9400,00050000101C9500
 name = Resolution
 path = "Minecraft: Wii U Edition/Graphics/Resolution"
 description = Changes the game's resolution.
-version = 3
+version = 7
 
 [Preset]
 name = 1280x720 (Default)
